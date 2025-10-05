@@ -1,0 +1,28 @@
+# deps
+node_modules/
+frontend/node_modules/
+
+# Cypress outputs
+cypress/screenshots/
+cypress/videos/
+cypress/downloads/
+cypress/reports/
+
+# OS / logs
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# env / cookies / fichiers de tests manuels
+.env
+.env.*
+cookies.txt
+add*.json
+login.json
+review.json
+
+# docker volumes
+mysql/
